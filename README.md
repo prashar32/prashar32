@@ -148,7 +148,7 @@ A multi-agent AI trading co-pilot for Indian markets, built solo end to end: six
 | Platform | Status |
 |---|---|
 | **[Codeforces](https://codeforces.com/profile/prashar32)** | Candidate Master · 2048 *(top ~100 in India)* |
-| **[CodeChef](https://www.codechef.com/users/prashar32)** | 6★ · 2208 |
+| **[CodeChef](https://www.codechef.com/users/prashar32)** | 6★ (highest) · 2208 |
 | **[LeetCode](https://leetcode.com/prashar32)** | Guardian · 2249 *(top 0.5%, all-time)* |
 | **[ICPC](https://icpc.global)** | 2× Regionalist |
 | **[Google Code Jam](https://en.wikipedia.org/wiki/Google_Code_Jam)** | Round 2 qualifier (2021) |
